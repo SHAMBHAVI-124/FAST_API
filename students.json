@@ -1,0 +1,11 @@
+{
+  "students": {
+    "1": {
+      "name": "shambhavi",
+      "email": "4mh23cs137@gmail.com",
+      "age": 20,
+      "course": "cse"
+    }
+  },
+  "next_id": 2
+}
